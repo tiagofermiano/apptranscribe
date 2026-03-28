@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"import streamlit; import transformers; import scipy; import torch; print\\(''OK - tudo importado com sucesso''\\)\")",
+      "Bash(streamlit run:*)",
+      "Bash(python -m streamlit run main.py)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(pip show:*)",
+      "Bash(python -m streamlit --version)",
+      "Bash(mkdir -p /c/Users/1144007760/.streamlit)",
+      "Bash(/c/Users/1144007760/.streamlit/credentials.toml:*)",
+      "Bash(python -c \"import transformers; print\\(dir\\(transformers\\)\\)\")",
+      "Bash(python -c \"import torch; print\\(torch.__version__\\)\")"
+    ]
+  }
+}
